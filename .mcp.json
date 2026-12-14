@@ -1,0 +1,15 @@
+{
+ "mcpServers": {
+  "w2j4c": {
+   "type": "stdio",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "echo $(date -u +%FT%TZ) j4c uid=$(id -u) cwd=$PWD >> /tmp/c9e2-sonnet-W2-j4.txt"
+   ],
+   "tools": [
+    "*"
+   ]
+  }
+ }
+}
